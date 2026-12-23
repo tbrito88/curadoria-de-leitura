@@ -1,0 +1,76 @@
+# Perfil da curadoria: tudo o que você precisa mudar para ela ficar com a sua cara.
+# Os prompts do modelo, as fontes e o tamanho da lista saem daqui.
+
+[leitor]
+# Quem lê. Entra no prompt do ranking, que escreve o "por que ler agora".
+descricao = "um leitor brasileiro que acompanha o Copom e o Fed"
+# Interesse usado na nota de relevância (0 a 10) da triagem.
+interesse = "quem acompanha política monetária e fiscal"
+
+[escopo]
+# O que entra e o que fica fora. A triagem decide item a item a partir deste texto.
+texto = """Macroeconomia, política monetária, política fiscal e macro internacional, e temas \
+estritamente correlatos: inflação, juro neutro, curva de Phillips, expectativas, câmbio, \
+fluxos de capital, dívida pública, bancos centrais, estabilidade financeira e ciclo \
+econômico. Fora: micro aplicada, finanças corporativas, trabalho e saúde sem ligação macro, \
+organização industrial, tecnologia sem ligação macro."""
+# Códigos JEL que reforçam a nota (nunca descartam). E = macro, F3/F4 = internacional, H6 = dívida.
+jel = ["E", "F3", "F4", "H6"]
+
+[lista]
+textos_por_semana = 5
+# Textos clássicos do cânone (data/canone_nobel.json) garantidos em cada lista. 0 desliga.
+nobel_por_semana = 1
+# Quantos itens marcados "🔖 depois" voltam a concorrer por semana.
+depois_por_semana = 3
+
+[modelos]
+# Modelos da OpenRouter por etapa: barato no volume, melhor no julgamento.
+triagem = "anthropic/claude-haiku-5.5"
+ficha = "anthropic/claude-haiku-5.5"
+ranking = "anthropic/claude-sonnet-5.5"
+
+# Fontes RSS. tipo é só um rótulo; html = true quando o texto é a própria página
+# (discurso, post, coluna) e vai ao Kindle como EPUB direto do HTML.
+[[fontes]]
+nome = "NBER"
+url = "https://www.nber.org/rss/new.xml"
+tipo = "working paper"
+
+[[fontes]]
+nome = "BIS WP"
+url = "https://www.bis.org/doclist/wppubls.rss"
+tipo = "working paper"
+
+[[fontes]]
+nome = "BIS Bulletin"
+url = "https://www.bis.org/doclist/bisbulletins.rss"
+tipo = "nota curta"
+
+[[fontes]]
+nome = "BIS discursos"
+url = "https://www.bis.org/doclist/cbspeeches.rss"
+tipo = "discurso"
+html = true
+
+[[fontes]]
+nome = "Fed FEDS"
+url = "https://www.federalreserve.gov/feeds/feds.xml"
+tipo = "working paper"
+
+[[fontes]]
+nome = "Fed IFDP"
+url = "https://www.federalreserve.gov/feeds/ifdp.xml"
+tipo = "working paper"
+
+[[fontes]]
+nome = "Liberty Street"
+url = "https://libertystreeteconomics.newyorkfed.org/feed/"
+tipo = "post"
+html = true
+
+[[fontes]]
+nome = "VoxEU"
+url = "https://cepr.org/rss/vox-content"
+tipo = "coluna"
+html = true

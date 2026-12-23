@@ -1,0 +1,69 @@
+name: Lista semanal da curadoria
+
+"on":
+  # Disparado pelo Cron Trigger do Worker (worker/wrangler.toml), segunda 07:00 em
+  # Brasília: o cron do próprio Actions atrasava 10–13 h.
+  workflow_dispatch:
+    inputs:
+      no_send:
+        description: "Gerar a lista e gravar o estado, sem enviar ao Telegram (teste)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write  # comita state/ de volta (estado, lista atual)
+
+concurrency:
+  group: curadoria-estado  # duas execuções ao mesmo tempo disputariam o state/
+  cancel-in-progress: false
+
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instala dependências
+        run: pip install -r requirements.txt
+
+      - name: Gera e envia a lista
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ "${{ inputs.no_send }}" = "true" ]; then
+            python -m curadoria.semanal --no-send
+          else
+            python -m curadoria.semanal
+          fi
+
+      - name: Guarda a lista gerada
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: curadoria-${{ github.run_id }}
+          path: data/output/
+          retention-days: 30
+          if-no-files-found: ignore
+
+      - name: Persiste o estado
+        # Só quando mudou. O Worker comita state/cliques.json a qualquer momento,
+        # então o pull --rebase antes do push evita rejeição.
+        run: |
+          if [ -n "$(git status --porcelain state/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add state/
+            git commit -m "Lista semanal $(date -u +%F) [skip ci]"
+            git pull --rebase origin main
+            git push
+          else
+            echo "Estado sem mudanças."
+          fi

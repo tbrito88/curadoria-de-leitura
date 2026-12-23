@@ -1,0 +1,15 @@
+name = "curadoria-economica-bot"
+main = "src/index.js"
+compatibility_date = "2026-10-01"
+
+# Lista semanal: segunda 10:00 UTC (07:00 em Brasília). O cron do GitHub Actions
+# chegava a atrasar 10–13 h; o Cron Trigger da Cloudflare dispara o workflow na hora.
+[triggers]
+crons = ["0 10 * * 1"]
+
+[vars]
+GITHUB_REPO = "SEU-USUARIO/curadoria-de-leitura"  # troque pelo seu repositório
+GITHUB_BRANCH = "main"
+
+# Segredos (não ficam aqui): wrangler secret put TELEGRAM_BOT_TOKEN
+#   TELEGRAM_CHAT_ID, WEBHOOK_SECRET, GITHUB_TOKEN

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Listas geradas e PDFs do comitê do Nobel baixados para conferência
+data/output/
+data/cache/
+
+# Cache local do wrangler (id da conta Cloudflare)
+worker/.wrangler/
+worker/node_modules/

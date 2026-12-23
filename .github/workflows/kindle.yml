@@ -1,0 +1,68 @@
+name: Envio ao Kindle
+
+# Disparado pelo Worker quando o botão 📲 é tocado no Telegram.
+"on":
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Id do item no estado (ex.: nber-w35956)"
+        required: true
+        type: string
+      formato:
+        description: "pdf = original; epub = converte o paper (OCR) para EPUB refluível"
+        type: choice
+        options: [pdf, epub]
+        default: epub
+      ocr:
+        description: "Motor de OCR para papers (auto = pelo conteúdo do PDF)"
+        type: choice
+        options: [auto, local, mistral-ocr]
+        default: auto
+      enviar:
+        description: "Enviar ao Kindle (desmarcado = só gera o arquivo, para conferir)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  kindle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instala dependências
+        run: |
+          pip install -r requirements.txt
+          sudo apt-get install -y --no-install-recommends pandoc
+
+      - name: Envia ao Kindle
+        env:
+          ITEM_ID: ${{ inputs.id }}
+          KINDLE_FORMATO: ${{ inputs.formato }}
+          KINDLE_OCR: ${{ inputs.ocr != 'auto' && inputs.ocr || '' }}
+          KINDLE_GUARDA: data/output/kindle
+          KINDLE_SEM_ENVIO: ${{ inputs.enviar == false && '1' || '' }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          KINDLE_FROM: ${{ secrets.KINDLE_FROM }}
+          KINDLE_TO: ${{ secrets.KINDLE_TO }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m curadoria.kindle "$ITEM_ID"
+
+      - name: Guarda o arquivo enviado
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kindle-${{ github.run_id }}
+          path: data/output/kindle/
+          retention-days: 14
+          if-no-files-found: ignore

@@ -1,0 +1,108 @@
+[
+ {"premio": 1970, "laureados": ["Paul A. Samuelson"], "tema": "fundamentos", "papers": [
+  {"titulo": "Interactions between the Multiplier Analysis and the Principle of Acceleration", "autores": ["Paul A. Samuelson"], "ano": 1939, "veiculo": "Review of Economics and Statistics"},
+  {"titulo": "An Exact Consumption-Loan Model of Interest with or without the Social Contrivance of Money", "autores": ["Paul A. Samuelson"], "ano": 1958, "veiculo": "Journal of Political Economy"},
+  {"titulo": "Analytical Aspects of Anti-Inflation Policy", "autores": ["Paul A. Samuelson", "Robert M. Solow"], "ano": 1960, "veiculo": "American Economic Review"}
+ ]},
+ {"premio": 1972, "laureados": ["John R. Hicks"], "tema": "fundamentos", "papers": [
+  {"titulo": "Mr. Keynes and the \"Classics\"; A Suggested Interpretation", "autores": ["John R. Hicks"], "ano": 1937, "veiculo": "Econometrica"},
+  {"titulo": "A Suggestion for Simplifying the Theory of Money", "autores": ["John R. Hicks"], "ano": 1935, "veiculo": "Economica"}
+ ]},
+ {"premio": 1976, "laureados": ["Milton Friedman"], "tema": "monetaria", "papers": [
+  {"titulo": "The Role of Monetary Policy", "autores": ["Milton Friedman"], "ano": 1968, "veiculo": "American Economic Review"},
+  {"titulo": "Nobel Lecture: Inflation and Unemployment", "autores": ["Milton Friedman"], "ano": 1977, "veiculo": "Journal of Political Economy"},
+  {"titulo": "The Quantity Theory of Money: A Restatement", "autores": ["Milton Friedman"], "ano": 1956, "veiculo": "Studies in the Quantity Theory of Money"},
+  {"titulo": "A Monetary History of the United States, 1867-1960", "autores": ["Milton Friedman", "Anna J. Schwartz"], "ano": 1963, "veiculo": "Princeton University Press", "tipo": "livro"}
+ ]},
+ {"premio": 1977, "laureados": ["Bertil Ohlin", "James E. Meade"], "tema": "internacional", "papers": [
+  {"titulo": "The Theory of International Economic Policy, Vol. 1: The Balance of Payments", "autores": ["James E. Meade"], "ano": 1951, "veiculo": "Oxford University Press", "tipo": "livro"},
+  {"titulo": "Interregional and International Trade", "autores": ["Bertil Ohlin"], "ano": 1933, "veiculo": "Harvard University Press", "tipo": "livro"}
+ ]},
+ {"premio": 1980, "laureados": ["Lawrence R. Klein"], "tema": "fundamentos", "papers": [
+  {"titulo": "Economic Fluctuations in the United States, 1921-1941", "autores": ["Lawrence R. Klein"], "ano": 1950, "veiculo": "Wiley", "tipo": "livro"},
+  {"titulo": "An Econometric Model of the United States, 1929-1952", "autores": ["Lawrence R. Klein", "Arthur S. Goldberger"], "ano": 1955, "veiculo": "North-Holland", "tipo": "livro"}
+ ]},
+ {"premio": 1981, "laureados": ["James Tobin"], "tema": "monetaria", "papers": [
+  {"titulo": "Liquidity Preference as Behavior Towards Risk", "autores": ["James Tobin"], "ano": 1958, "veiculo": "Review of Economic Studies"},
+  {"titulo": "A General Equilibrium Approach to Monetary Theory", "autores": ["James Tobin"], "ano": 1969, "veiculo": "Journal of Money, Credit and Banking"},
+  {"titulo": "Money and Economic Growth", "autores": ["James Tobin"], "ano": 1965, "veiculo": "Econometrica"},
+  {"titulo": "A Proposal for International Monetary Reform", "autores": ["James Tobin"], "ano": 1978, "veiculo": "Eastern Economic Journal"}
+ ]},
+ {"premio": 1985, "laureados": ["Franco Modigliani"], "tema": "fiscal", "papers": [
+  {"titulo": "Liquidity Preference and the Theory of Interest and Money", "autores": ["Franco Modigliani"], "ano": 1944, "veiculo": "Econometrica"},
+  {"titulo": "Utility Analysis and the Consumption Function: An Interpretation of Cross-Section Data", "autores": ["Franco Modigliani", "Richard Brumberg"], "ano": 1954, "veiculo": "Post-Keynesian Economics"},
+  {"titulo": "Long-Run Implications of Alternative Fiscal Policies and the Burden of the National Debt", "autores": ["Franco Modigliani"], "ano": 1961, "veiculo": "Economic Journal"}
+ ]},
+ {"premio": 1986, "laureados": ["James M. Buchanan"], "tema": "fiscal", "papers": [
+  {"titulo": "The Calculus of Consent: Logical Foundations of Constitutional Democracy", "autores": ["James M. Buchanan", "Gordon Tullock"], "ano": 1962, "veiculo": "University of Michigan Press", "tipo": "livro"},
+  {"titulo": "Public Principles of Public Debt", "autores": ["James M. Buchanan"], "ano": 1958, "veiculo": "Richard D. Irwin", "tipo": "livro"},
+  {"titulo": "Democracy in Deficit: The Political Legacy of Lord Keynes", "autores": ["James M. Buchanan", "Richard E. Wagner"], "ano": 1977, "veiculo": "Academic Press", "tipo": "livro"}
+ ]},
+ {"premio": 1989, "laureados": ["Trygve Haavelmo"], "tema": "metodos", "papers": [
+  {"titulo": "The Probability Approach in Econometrics", "autores": ["Trygve Haavelmo"], "ano": 1944, "veiculo": "Econometrica (suplemento)"},
+  {"titulo": "Multiplier Effects of a Balanced Budget", "autores": ["Trygve Haavelmo"], "ano": 1945, "veiculo": "Econometrica"}
+ ]},
+ {"premio": 1995, "laureados": ["Robert E. Lucas Jr."], "tema": "monetaria", "papers": [
+  {"titulo": "Expectations and the Neutrality of Money", "autores": ["Robert E. Lucas Jr."], "ano": 1972, "veiculo": "Journal of Economic Theory"},
+  {"titulo": "Some International Evidence on Output-Inflation Tradeoffs", "autores": ["Robert E. Lucas Jr."], "ano": 1973, "veiculo": "American Economic Review"},
+  {"titulo": "Econometric Policy Evaluation: A Critique", "autores": ["Robert E. Lucas Jr."], "ano": 1976, "veiculo": "Carnegie-Rochester Conference Series on Public Policy"},
+  {"titulo": "Optimal Fiscal and Monetary Policy in an Economy without Capital", "autores": ["Robert E. Lucas Jr.", "Nancy L. Stokey"], "ano": 1983, "veiculo": "Journal of Monetary Economics"},
+  {"titulo": "Nobel Lecture: Monetary Neutrality", "autores": ["Robert E. Lucas Jr."], "ano": 1996, "veiculo": "Journal of Political Economy"}
+ ]},
+ {"premio": 1999, "laureados": ["Robert A. Mundell"], "tema": "internacional", "papers": [
+  {"titulo": "A Theory of Optimum Currency Areas", "autores": ["Robert A. Mundell"], "ano": 1961, "veiculo": "American Economic Review"},
+  {"titulo": "Capital Mobility and Stabilization Policy under Fixed and Flexible Exchange Rates", "autores": ["Robert A. Mundell"], "ano": 1963, "veiculo": "Canadian Journal of Economics and Political Science"},
+  {"titulo": "The Appropriate Use of Monetary and Fiscal Policy for Internal and External Stability", "autores": ["Robert A. Mundell"], "ano": 1962, "veiculo": "IMF Staff Papers"},
+  {"titulo": "Inflation and Real Interest", "autores": ["Robert A. Mundell"], "ano": 1963, "veiculo": "Journal of Political Economy"}
+ ]},
+ {"premio": 2003, "laureados": ["Robert F. Engle", "Clive W. J. Granger"], "tema": "metodos", "papers": [
+  {"titulo": "Autoregressive Conditional Heteroscedasticity with Estimates of the Variance of United Kingdom Inflation", "autores": ["Robert F. Engle"], "ano": 1982, "veiculo": "Econometrica", "comite_confirmado_manual": true},
+  {"titulo": "Co-Integration and Error Correction: Representation, Estimation, and Testing", "autores": ["Robert F. Engle", "Clive W. J. Granger"], "ano": 1987, "veiculo": "Econometrica"},
+  {"titulo": "Investigating Causal Relations by Econometric Models and Cross-Spectral Methods", "autores": ["Clive W. J. Granger"], "ano": 1969, "veiculo": "Econometrica"}
+ ]},
+ {"premio": 2004, "laureados": ["Finn E. Kydland", "Edward C. Prescott"], "tema": "monetaria", "papers": [
+  {"titulo": "Rules Rather than Discretion: The Inconsistency of Optimal Plans", "autores": ["Finn E. Kydland", "Edward C. Prescott"], "ano": 1977, "veiculo": "Journal of Political Economy"},
+  {"titulo": "Time to Build and Aggregate Fluctuations", "autores": ["Finn E. Kydland", "Edward C. Prescott"], "ano": 1982, "veiculo": "Econometrica"},
+  {"titulo": "Theory Ahead of Business Cycle Measurement", "autores": ["Edward C. Prescott"], "ano": 1986, "veiculo": "Carnegie-Rochester Conference Series on Public Policy"}
+ ]},
+ {"premio": 2006, "laureados": ["Edmund S. Phelps"], "tema": "monetaria", "papers": [
+  {"titulo": "Phillips Curves, Expectations of Inflation and Optimal Unemployment over Time", "autores": ["Edmund S. Phelps"], "ano": 1967, "veiculo": "Economica"},
+  {"titulo": "Money-Wage Dynamics and Labor-Market Equilibrium", "autores": ["Edmund S. Phelps"], "ano": 1968, "veiculo": "Journal of Political Economy"},
+  {"titulo": "Inflation in the Theory of Public Finance", "autores": ["Edmund S. Phelps"], "ano": 1973, "veiculo": "Swedish Journal of Economics"},
+  {"titulo": "Stabilizing Powers of Monetary Policy under Rational Expectations", "autores": ["Edmund S. Phelps", "John B. Taylor"], "ano": 1977, "veiculo": "Journal of Political Economy"}
+ ]},
+ {"premio": 2008, "laureados": ["Paul Krugman"], "tema": "internacional", "papers": [
+  {"titulo": "A Model of Balance-of-Payments Crises", "autores": ["Paul Krugman"], "ano": 1979, "veiculo": "Journal of Money, Credit and Banking"},
+  {"titulo": "It's Baaack: Japan's Slump and the Return of the Liquidity Trap", "autores": ["Paul Krugman"], "ano": 1998, "veiculo": "Brookings Papers on Economic Activity"},
+  {"titulo": "Target Zones and Exchange Rate Dynamics", "autores": ["Paul Krugman"], "ano": 1991, "veiculo": "Quarterly Journal of Economics"}
+ ]},
+ {"premio": 2011, "laureados": ["Thomas J. Sargent", "Christopher A. Sims"], "tema": "monetaria", "papers": [
+  {"titulo": "Some Unpleasant Monetarist Arithmetic", "autores": ["Thomas J. Sargent", "Neil Wallace"], "ano": 1981, "veiculo": "Federal Reserve Bank of Minneapolis Quarterly Review"},
+  {"titulo": "\"Rational\" Expectations, the Optimal Monetary Instrument, and the Optimal Money Supply Rule", "autores": ["Thomas J. Sargent", "Neil Wallace"], "ano": 1975, "veiculo": "Journal of Political Economy"},
+  {"titulo": "The Ends of Four Big Inflations", "autores": ["Thomas J. Sargent"], "ano": 1982, "veiculo": "Inflation: Causes and Effects (NBER)"},
+  {"titulo": "Macroeconomics and Reality", "autores": ["Christopher A. Sims"], "ano": 1980, "veiculo": "Econometrica"},
+  {"titulo": "Interpreting the Macroeconomic Time Series Facts: The Effects of Monetary Policy", "autores": ["Christopher A. Sims"], "ano": 1992, "veiculo": "European Economic Review", "comite_confirmado_manual": true},
+  {"titulo": "A Simple Model for Study of the Determination of the Price Level and the Interaction of Monetary and Fiscal Policy", "autores": ["Christopher A. Sims"], "ano": 1994, "veiculo": "Economic Theory", "comite_confirmado_manual": true}
+ ]},
+ {"premio": 2013, "laureados": ["Lars Peter Hansen"], "tema": "metodos", "papers": [
+  {"titulo": "Large Sample Properties of Generalized Method of Moments Estimators", "autores": ["Lars Peter Hansen"], "ano": 1982, "veiculo": "Econometrica"},
+  {"titulo": "Generalized Instrumental Variables Estimation of Nonlinear Rational Expectations Models", "autores": ["Lars Peter Hansen", "Kenneth J. Singleton"], "ano": 1982, "veiculo": "Econometrica"}
+ ]},
+ {"premio": 2022, "laureados": ["Ben S. Bernanke", "Douglas W. Diamond", "Philip H. Dybvig"], "tema": "financeiro", "papers": [
+  {"titulo": "Nonmonetary Effects of the Financial Crisis in the Propagation of the Great Depression", "autores": ["Ben S. Bernanke"], "ano": 1983, "veiculo": "American Economic Review"},
+  {"titulo": "Bank Runs, Deposit Insurance, and Liquidity", "autores": ["Douglas W. Diamond", "Philip H. Dybvig"], "ano": 1983, "veiculo": "Journal of Political Economy"},
+  {"titulo": "Financial Intermediation and Delegated Monitoring", "autores": ["Douglas W. Diamond"], "ano": 1984, "veiculo": "Review of Economic Studies"},
+  {"titulo": "Agency Costs, Net Worth, and Business Fluctuations", "autores": ["Ben S. Bernanke", "Mark Gertler"], "ano": 1989, "veiculo": "American Economic Review"},
+  {"titulo": "Inside the Black Box: The Credit Channel of Monetary Policy Transmission", "autores": ["Ben S. Bernanke", "Mark Gertler"], "ano": 1995, "veiculo": "Journal of Economic Perspectives"}
+ ]},
+ {"premio": 2026, "laureados": ["Robert E. Hall", "Michael Woodford"], "tema": "monetaria", "papers": [
+  {"titulo": "Stochastic Implications of the Life Cycle-Permanent Income Hypothesis: Theory and Evidence", "autores": ["Robert E. Hall"], "ano": 1978, "veiculo": "Journal of Political Economy"},
+  {"titulo": "Intertemporal Substitution in Consumption", "autores": ["Robert E. Hall"], "ano": 1988, "veiculo": "Journal of Political Economy"},
+  {"titulo": "Markups and the Business Cycle", "autores": ["Julio J. Rotemberg", "Michael Woodford"], "ano": 1991, "veiculo": "NBER Macroeconomics Annual"},
+  {"titulo": "An Optimization-Based Econometric Framework for the Evaluation of Monetary Policy", "autores": ["Julio J. Rotemberg", "Michael Woodford"], "ano": 1997, "veiculo": "NBER Macroeconomics Annual"},
+  {"titulo": "Price-Level Determinacy without Control of a Monetary Aggregate", "autores": ["Michael Woodford"], "ano": 1995, "veiculo": "Carnegie-Rochester Conference Series on Public Policy"},
+  {"titulo": "Doing without Money: Controlling Inflation in a Post-Monetary World", "autores": ["Michael Woodford"], "ano": 1998, "veiculo": "Review of Economic Dynamics"},
+  {"titulo": "Interest and Prices: Foundations of a Theory of Monetary Policy", "autores": ["Michael Woodford"], "ano": 2003, "veiculo": "Princeton University Press", "tipo": "livro"},
+  {"titulo": "Central Bank Communication and Policy Effectiveness", "autores": ["Michael Woodford"], "ano": 2005, "veiculo": "Jackson Hole Economic Policy Symposium"}
+ ]}
+]

@@ -1,0 +1,1493 @@
+{
+ "gerado_por": "curadoria/build_canone.py",
+ "revisar": [
+  "nobel1970-samuelson1960",
+  "nobel1976-friedman1968",
+  "nobel1976-friedman1956",
+  "nobel2022-bernanke1983"
+ ],
+ "papers": [
+  {
+   "id": "nobel1970-samuelson1939",
+   "premio": 1970,
+   "laureados": [
+    "Paul A. Samuelson"
+   ],
+   "tema": "fundamentos",
+   "tipo": "artigo",
+   "titulo": "Interactions between the Multiplier Analysis and the Principle of Acceleration",
+   "autores": [
+    "Paul A. Samuelson"
+   ],
+   "ano": 1939,
+   "veiculo": "Review of Economics and Statistics",
+   "citado_pelo_comite": null,
+   "openalex_id": "https://openalex.org/W2316326196",
+   "doi": "https://doi.org/10.2307/1927758",
+   "citacoes": 966,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1970-samuelson1958",
+   "premio": 1970,
+   "laureados": [
+    "Paul A. Samuelson"
+   ],
+   "tema": "fundamentos",
+   "tipo": "artigo",
+   "titulo": "An Exact Consumption-Loan Model of Interest with or without the Social Contrivance of Money",
+   "autores": [
+    "Paul A. Samuelson"
+   ],
+   "ano": 1958,
+   "veiculo": "Journal of Political Economy",
+   "citado_pelo_comite": null,
+   "openalex_id": "https://openalex.org/W2003180600",
+   "doi": "https://doi.org/10.1086/258100",
+   "citacoes": 3538,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1970-samuelson1960",
+   "premio": 1970,
+   "laureados": [
+    "Paul A. Samuelson"
+   ],
+   "tema": "fundamentos",
+   "tipo": "artigo",
+   "titulo": "Analytical Aspects of Anti-Inflation Policy",
+   "autores": [
+    "Paul A. Samuelson",
+    "Robert M. Solow"
+   ],
+   "ano": 1960,
+   "veiculo": "American Economic Review",
+   "citado_pelo_comite": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1972-hicks1937",
+   "premio": 1972,
+   "laureados": [
+    "John R. Hicks"
+   ],
+   "tema": "fundamentos",
+   "tipo": "artigo",
+   "titulo": "Mr. Keynes and the \"Classics\"; A Suggested Interpretation",
+   "autores": [
+    "John R. Hicks"
+   ],
+   "ano": 1937,
+   "veiculo": "Econometrica",
+   "citado_pelo_comite": null,
+   "openalex_id": "https://openalex.org/W2329234417",
+   "doi": "https://doi.org/10.2307/1907242",
+   "citacoes": 1943,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1972-hicks1935",
+   "premio": 1972,
+   "laureados": [
+    "John R. Hicks"
+   ],
+   "tema": "fundamentos",
+   "tipo": "artigo",
+   "titulo": "A Suggestion for Simplifying the Theory of Money",
+   "autores": [
+    "John R. Hicks"
+   ],
+   "ano": 1935,
+   "veiculo": "Economica",
+   "citado_pelo_comite": null,
+   "openalex_id": "https://openalex.org/W4246957979",
+   "doi": "https://doi.org/10.2307/2549103",
+   "citacoes": 341,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1976-friedman1968",
+   "premio": 1976,
+   "laureados": [
+    "Milton Friedman"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "The Role of Monetary Policy",
+   "autores": [
+    "Milton Friedman"
+   ],
+   "ano": 1968,
+   "veiculo": "American Economic Review",
+   "citado_pelo_comite": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1976-friedman1977",
+   "premio": 1976,
+   "laureados": [
+    "Milton Friedman"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Nobel Lecture: Inflation and Unemployment",
+   "autores": [
+    "Milton Friedman"
+   ],
+   "ano": 1977,
+   "veiculo": "Journal of Political Economy",
+   "citado_pelo_comite": null,
+   "openalex_id": "https://openalex.org/W2076301377",
+   "doi": "https://doi.org/10.1086/260579",
+   "citacoes": 1800,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1976-friedman1956",
+   "premio": 1976,
+   "laureados": [
+    "Milton Friedman"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "The Quantity Theory of Money: A Restatement",
+   "autores": [
+    "Milton Friedman"
+   ],
+   "ano": 1956,
+   "veiculo": "Studies in the Quantity Theory of Money",
+   "citado_pelo_comite": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1976-friedman1963",
+   "premio": 1976,
+   "laureados": [
+    "Milton Friedman"
+   ],
+   "tema": "monetaria",
+   "tipo": "livro",
+   "titulo": "A Monetary History of the United States, 1867-1960",
+   "autores": [
+    "Milton Friedman",
+    "Anna J. Schwartz"
+   ],
+   "ano": 1963,
+   "veiculo": "Princeton University Press",
+   "citado_pelo_comite": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1977-meade1951",
+   "premio": 1977,
+   "laureados": [
+    "Bertil Ohlin",
+    "James E. Meade"
+   ],
+   "tema": "internacional",
+   "tipo": "livro",
+   "titulo": "The Theory of International Economic Policy, Vol. 1: The Balance of Payments",
+   "autores": [
+    "James E. Meade"
+   ],
+   "ano": 1951,
+   "veiculo": "Oxford University Press",
+   "citado_pelo_comite": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1977-ohlin1933",
+   "premio": 1977,
+   "laureados": [
+    "Bertil Ohlin",
+    "James E. Meade"
+   ],
+   "tema": "internacional",
+   "tipo": "livro",
+   "titulo": "Interregional and International Trade",
+   "autores": [
+    "Bertil Ohlin"
+   ],
+   "ano": 1933,
+   "veiculo": "Harvard University Press",
+   "citado_pelo_comite": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1980-klein1950",
+   "premio": 1980,
+   "laureados": [
+    "Lawrence R. Klein"
+   ],
+   "tema": "fundamentos",
+   "tipo": "livro",
+   "titulo": "Economic Fluctuations in the United States, 1921-1941",
+   "autores": [
+    "Lawrence R. Klein"
+   ],
+   "ano": 1950,
+   "veiculo": "Wiley",
+   "citado_pelo_comite": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1980-klein1955",
+   "premio": 1980,
+   "laureados": [
+    "Lawrence R. Klein"
+   ],
+   "tema": "fundamentos",
+   "tipo": "livro",
+   "titulo": "An Econometric Model of the United States, 1929-1952",
+   "autores": [
+    "Lawrence R. Klein",
+    "Arthur S. Goldberger"
+   ],
+   "ano": 1955,
+   "veiculo": "North-Holland",
+   "citado_pelo_comite": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1981-tobin1958",
+   "premio": 1981,
+   "laureados": [
+    "James Tobin"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Liquidity Preference as Behavior Towards Risk",
+   "autores": [
+    "James Tobin"
+   ],
+   "ano": 1958,
+   "veiculo": "Review of Economic Studies",
+   "citado_pelo_comite": null,
+   "openalex_id": "https://openalex.org/W2062229217",
+   "doi": "https://doi.org/10.2307/2296205",
+   "citacoes": 3916,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1981-tobin1969",
+   "premio": 1981,
+   "laureados": [
+    "James Tobin"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "A General Equilibrium Approach to Monetary Theory",
+   "autores": [
+    "James Tobin"
+   ],
+   "ano": 1969,
+   "veiculo": "Journal of Money, Credit and Banking",
+   "citado_pelo_comite": null,
+   "openalex_id": "https://openalex.org/W1978282661",
+   "doi": "https://doi.org/10.2307/1991374",
+   "citacoes": 5343,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1981-tobin1965",
+   "premio": 1981,
+   "laureados": [
+    "James Tobin"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Money and Economic Growth",
+   "autores": [
+    "James Tobin"
+   ],
+   "ano": 1965,
+   "veiculo": "Econometrica",
+   "citado_pelo_comite": null,
+   "openalex_id": "https://openalex.org/W2016944773",
+   "doi": "https://doi.org/10.2307/1910352",
+   "citacoes": 1672,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1981-tobin1978",
+   "premio": 1981,
+   "laureados": [
+    "James Tobin"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "A Proposal for International Monetary Reform",
+   "autores": [
+    "James Tobin"
+   ],
+   "ano": 1978,
+   "veiculo": "Eastern Economic Journal",
+   "citado_pelo_comite": null,
+   "openalex_id": "https://openalex.org/W1601644745",
+   "doi": null,
+   "citacoes": 707,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1985-modigliani1944",
+   "premio": 1985,
+   "laureados": [
+    "Franco Modigliani"
+   ],
+   "tema": "fiscal",
+   "tipo": "artigo",
+   "titulo": "Liquidity Preference and the Theory of Interest and Money",
+   "autores": [
+    "Franco Modigliani"
+   ],
+   "ano": 1944,
+   "veiculo": "Econometrica",
+   "citado_pelo_comite": null,
+   "openalex_id": "https://openalex.org/W2326363142",
+   "doi": "https://doi.org/10.2307/1905567",
+   "citacoes": 842,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1985-modigliani1954",
+   "premio": 1985,
+   "laureados": [
+    "Franco Modigliani"
+   ],
+   "tema": "fiscal",
+   "tipo": "artigo",
+   "titulo": "Utility Analysis and the Consumption Function: An Interpretation of Cross-Section Data",
+   "autores": [
+    "Franco Modigliani",
+    "Richard Brumberg"
+   ],
+   "ano": 1954,
+   "veiculo": "Post-Keynesian Economics",
+   "citado_pelo_comite": null,
+   "openalex_id": "https://openalex.org/W3206724965",
+   "doi": null,
+   "citacoes": 1035,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1985-modigliani1961",
+   "premio": 1985,
+   "laureados": [
+    "Franco Modigliani"
+   ],
+   "tema": "fiscal",
+   "tipo": "artigo",
+   "titulo": "Long-Run Implications of Alternative Fiscal Policies and the Burden of the National Debt",
+   "autores": [
+    "Franco Modigliani"
+   ],
+   "ano": 1961,
+   "veiculo": "Economic Journal",
+   "citado_pelo_comite": null,
+   "openalex_id": "https://openalex.org/W2312283238",
+   "doi": "https://doi.org/10.2307/2228247",
+   "citacoes": 417,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1986-buchanan1962",
+   "premio": 1986,
+   "laureados": [
+    "James M. Buchanan"
+   ],
+   "tema": "fiscal",
+   "tipo": "livro",
+   "titulo": "The Calculus of Consent: Logical Foundations of Constitutional Democracy",
+   "autores": [
+    "James M. Buchanan",
+    "Gordon Tullock"
+   ],
+   "ano": 1962,
+   "veiculo": "University of Michigan Press",
+   "citado_pelo_comite": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1986-buchanan1958",
+   "premio": 1986,
+   "laureados": [
+    "James M. Buchanan"
+   ],
+   "tema": "fiscal",
+   "tipo": "livro",
+   "titulo": "Public Principles of Public Debt",
+   "autores": [
+    "James M. Buchanan"
+   ],
+   "ano": 1958,
+   "veiculo": "Richard D. Irwin",
+   "citado_pelo_comite": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1986-buchanan1977",
+   "premio": 1986,
+   "laureados": [
+    "James M. Buchanan"
+   ],
+   "tema": "fiscal",
+   "tipo": "livro",
+   "titulo": "Democracy in Deficit: The Political Legacy of Lord Keynes",
+   "autores": [
+    "James M. Buchanan",
+    "Richard E. Wagner"
+   ],
+   "ano": 1977,
+   "veiculo": "Academic Press",
+   "citado_pelo_comite": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1989-haavelmo1944",
+   "premio": 1989,
+   "laureados": [
+    "Trygve Haavelmo"
+   ],
+   "tema": "metodos",
+   "tipo": "artigo",
+   "titulo": "The Probability Approach in Econometrics",
+   "autores": [
+    "Trygve Haavelmo"
+   ],
+   "ano": 1944,
+   "veiculo": "Econometrica (suplemento)",
+   "citado_pelo_comite": null,
+   "openalex_id": "https://openalex.org/W2083211221",
+   "doi": "https://doi.org/10.2307/1906935",
+   "citacoes": 1323,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1989-haavelmo1945",
+   "premio": 1989,
+   "laureados": [
+    "Trygve Haavelmo"
+   ],
+   "tema": "metodos",
+   "tipo": "artigo",
+   "titulo": "Multiplier Effects of a Balanced Budget",
+   "autores": [
+    "Trygve Haavelmo"
+   ],
+   "ano": 1945,
+   "veiculo": "Econometrica",
+   "citado_pelo_comite": null,
+   "openalex_id": "https://openalex.org/W2074322522",
+   "doi": "https://doi.org/10.2307/1906924",
+   "citacoes": 192,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1995-lucas1972",
+   "premio": 1995,
+   "laureados": [
+    "Robert E. Lucas Jr."
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Expectations and the Neutrality of Money",
+   "autores": [
+    "Robert E. Lucas Jr."
+   ],
+   "ano": 1972,
+   "veiculo": "Journal of Economic Theory",
+   "citado_pelo_comite": null,
+   "openalex_id": "https://openalex.org/W2087096517",
+   "doi": "https://doi.org/10.1016/0022-0531(72)90142-1",
+   "citacoes": 4829,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1995-lucas1973",
+   "premio": 1995,
+   "laureados": [
+    "Robert E. Lucas Jr."
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Some International Evidence on Output-Inflation Tradeoffs",
+   "autores": [
+    "Robert E. Lucas Jr."
+   ],
+   "ano": 1973,
+   "veiculo": "American Economic Review",
+   "citado_pelo_comite": null,
+   "openalex_id": "https://openalex.org/W2125534266",
+   "doi": null,
+   "citacoes": 2451,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1995-lucas1976",
+   "premio": 1995,
+   "laureados": [
+    "Robert E. Lucas Jr."
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Econometric Policy Evaluation: A Critique",
+   "autores": [
+    "Robert E. Lucas Jr."
+   ],
+   "ano": 1976,
+   "veiculo": "Carnegie-Rochester Conference Series on Public Policy",
+   "citado_pelo_comite": null,
+   "openalex_id": "https://openalex.org/W2070720254",
+   "doi": "https://doi.org/10.1016/s0167-2231(76)80003-6",
+   "citacoes": 6107,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1995-lucas1983",
+   "premio": 1995,
+   "laureados": [
+    "Robert E. Lucas Jr."
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Optimal Fiscal and Monetary Policy in an Economy without Capital",
+   "autores": [
+    "Robert E. Lucas Jr.",
+    "Nancy L. Stokey"
+   ],
+   "ano": 1983,
+   "veiculo": "Journal of Monetary Economics",
+   "citado_pelo_comite": null,
+   "openalex_id": "https://openalex.org/W2088133319",
+   "doi": "https://doi.org/10.1016/0304-3932(83)90049-1",
+   "citacoes": 1878,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1995-lucas1996",
+   "premio": 1995,
+   "laureados": [
+    "Robert E. Lucas Jr."
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Nobel Lecture: Monetary Neutrality",
+   "autores": [
+    "Robert E. Lucas Jr."
+   ],
+   "ano": 1996,
+   "veiculo": "Journal of Political Economy",
+   "citado_pelo_comite": null,
+   "openalex_id": "https://openalex.org/W2163488867",
+   "doi": "https://doi.org/10.1086/262037",
+   "citacoes": 541,
+   "pdf_aberto": null,
+   "pagina_aberta": "http://knowledge.uchicago.edu/record/6013",
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1999-mundell1961",
+   "premio": 1999,
+   "laureados": [
+    "Robert A. Mundell"
+   ],
+   "tema": "internacional",
+   "tipo": "artigo",
+   "titulo": "A Theory of Optimum Currency Areas",
+   "autores": [
+    "Robert A. Mundell"
+   ],
+   "ano": 1961,
+   "veiculo": "American Economic Review",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W180979610",
+   "doi": null,
+   "citacoes": 4546,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1999-mundell1963",
+   "premio": 1999,
+   "laureados": [
+    "Robert A. Mundell"
+   ],
+   "tema": "internacional",
+   "tipo": "artigo",
+   "titulo": "Capital Mobility and Stabilization Policy under Fixed and Flexible Exchange Rates",
+   "autores": [
+    "Robert A. Mundell"
+   ],
+   "ano": 1963,
+   "veiculo": "Canadian Journal of Economics and Political Science",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W1600001357",
+   "doi": "https://doi.org/10.2307/139336",
+   "citacoes": 2698,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1999-mundell1962",
+   "premio": 1999,
+   "laureados": [
+    "Robert A. Mundell"
+   ],
+   "tema": "internacional",
+   "tipo": "artigo",
+   "titulo": "The Appropriate Use of Monetary and Fiscal Policy for Internal and External Stability",
+   "autores": [
+    "Robert A. Mundell"
+   ],
+   "ano": 1962,
+   "veiculo": "IMF Staff Papers",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W1975787670",
+   "doi": "https://doi.org/10.2307/3866082",
+   "citacoes": 674,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel1999-mundell1963b",
+   "premio": 1999,
+   "laureados": [
+    "Robert A. Mundell"
+   ],
+   "tema": "internacional",
+   "tipo": "artigo",
+   "titulo": "Inflation and Real Interest",
+   "autores": [
+    "Robert A. Mundell"
+   ],
+   "ano": 1963,
+   "veiculo": "Journal of Political Economy",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2028295677",
+   "doi": "https://doi.org/10.1086/258771",
+   "citacoes": 720,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2003-engle1982",
+   "premio": 2003,
+   "laureados": [
+    "Robert F. Engle",
+    "Clive W. J. Granger"
+   ],
+   "tema": "metodos",
+   "tipo": "artigo",
+   "titulo": "Autoregressive Conditional Heteroscedasticity with Estimates of the Variance of United Kingdom Inflation",
+   "autores": [
+    "Robert F. Engle"
+   ],
+   "ano": 1982,
+   "veiculo": "Econometrica",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W1979575715",
+   "doi": "https://doi.org/10.2307/1912773",
+   "citacoes": 20695,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2003-engle1987",
+   "premio": 2003,
+   "laureados": [
+    "Robert F. Engle",
+    "Clive W. J. Granger"
+   ],
+   "tema": "metodos",
+   "tipo": "artigo",
+   "titulo": "Co-Integration and Error Correction: Representation, Estimation, and Testing",
+   "autores": [
+    "Robert F. Engle",
+    "Clive W. J. Granger"
+   ],
+   "ano": 1987,
+   "veiculo": "Econometrica",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2110603299",
+   "doi": "https://doi.org/10.2307/1913236",
+   "citacoes": 32000,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2003-granger1969",
+   "premio": 2003,
+   "laureados": [
+    "Robert F. Engle",
+    "Clive W. J. Granger"
+   ],
+   "tema": "metodos",
+   "tipo": "artigo",
+   "titulo": "Investigating Causal Relations by Econometric Models and Cross-Spectral Methods",
+   "autores": [
+    "Clive W. J. Granger"
+   ],
+   "ano": 1969,
+   "veiculo": "Econometrica",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2178225550",
+   "doi": "https://doi.org/10.2307/1912791",
+   "citacoes": 22979,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2004-kydland1977",
+   "premio": 2004,
+   "laureados": [
+    "Finn E. Kydland",
+    "Edward C. Prescott"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Rules Rather than Discretion: The Inconsistency of Optimal Plans",
+   "autores": [
+    "Finn E. Kydland",
+    "Edward C. Prescott"
+   ],
+   "ano": 1977,
+   "veiculo": "Journal of Political Economy",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2169417293",
+   "doi": "https://doi.org/10.1086/260580",
+   "citacoes": 7903,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2004-kydland1982",
+   "premio": 2004,
+   "laureados": [
+    "Finn E. Kydland",
+    "Edward C. Prescott"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Time to Build and Aggregate Fluctuations",
+   "autores": [
+    "Finn E. Kydland",
+    "Edward C. Prescott"
+   ],
+   "ano": 1982,
+   "veiculo": "Econometrica",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2146207816",
+   "doi": "https://doi.org/10.2307/1913386",
+   "citacoes": 5939,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2004-prescott1986",
+   "premio": 2004,
+   "laureados": [
+    "Finn E. Kydland",
+    "Edward C. Prescott"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Theory Ahead of Business Cycle Measurement",
+   "autores": [
+    "Edward C. Prescott"
+   ],
+   "ano": 1986,
+   "veiculo": "Carnegie-Rochester Conference Series on Public Policy",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2112070030",
+   "doi": "https://doi.org/10.1016/0167-2231(86)90035-7",
+   "citacoes": 1664,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2006-phelps1967",
+   "premio": 2006,
+   "laureados": [
+    "Edmund S. Phelps"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Phillips Curves, Expectations of Inflation and Optimal Unemployment over Time",
+   "autores": [
+    "Edmund S. Phelps"
+   ],
+   "ano": 1967,
+   "veiculo": "Economica",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2320686922",
+   "doi": "https://doi.org/10.2307/2552025",
+   "citacoes": 1657,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2006-phelps1968",
+   "premio": 2006,
+   "laureados": [
+    "Edmund S. Phelps"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Money-Wage Dynamics and Labor-Market Equilibrium",
+   "autores": [
+    "Edmund S. Phelps"
+   ],
+   "ano": 1968,
+   "veiculo": "Journal of Political Economy",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2041662795",
+   "doi": "https://doi.org/10.1086/259438",
+   "citacoes": 1400,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2006-phelps1973",
+   "premio": 2006,
+   "laureados": [
+    "Edmund S. Phelps"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Inflation in the Theory of Public Finance",
+   "autores": [
+    "Edmund S. Phelps"
+   ],
+   "ano": 1973,
+   "veiculo": "Swedish Journal of Economics",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W4241321846",
+   "doi": "https://doi.org/10.2307/3439275",
+   "citacoes": 410,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2006-phelps1977",
+   "premio": 2006,
+   "laureados": [
+    "Edmund S. Phelps"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Stabilizing Powers of Monetary Policy under Rational Expectations",
+   "autores": [
+    "Edmund S. Phelps",
+    "John B. Taylor"
+   ],
+   "ano": 1977,
+   "veiculo": "Journal of Political Economy",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2029542902",
+   "doi": "https://doi.org/10.1086/260550",
+   "citacoes": 528,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2008-krugman1979",
+   "premio": 2008,
+   "laureados": [
+    "Paul Krugman"
+   ],
+   "tema": "internacional",
+   "tipo": "artigo",
+   "titulo": "A Model of Balance-of-Payments Crises",
+   "autores": [
+    "Paul Krugman"
+   ],
+   "ano": 1979,
+   "veiculo": "Journal of Money, Credit and Banking",
+   "citado_pelo_comite": false,
+   "openalex_id": "https://openalex.org/W2009492905",
+   "doi": "https://doi.org/10.2307/1991793",
+   "citacoes": 2927,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 2
+  },
+  {
+   "id": "nobel2008-krugman1998",
+   "premio": 2008,
+   "laureados": [
+    "Paul Krugman"
+   ],
+   "tema": "internacional",
+   "tipo": "artigo",
+   "titulo": "It's Baaack: Japan's Slump and the Return of the Liquidity Trap",
+   "autores": [
+    "Paul Krugman"
+   ],
+   "ano": 1998,
+   "veiculo": "Brookings Papers on Economic Activity",
+   "citado_pelo_comite": false,
+   "openalex_id": "https://openalex.org/W2057366755",
+   "doi": "https://doi.org/10.2307/2534694",
+   "citacoes": 1754,
+   "pdf_aberto": "https://www.brookings.edu/wp-content/uploads/1998/06/1998b_bpea_krugman_dominquez_rogoff.pdf",
+   "pagina_aberta": "https://www.brookings.edu/wp-content/uploads/1998/06/1998b_bpea_krugman_dominquez_rogoff.pdf",
+   "prioridade": 2
+  },
+  {
+   "id": "nobel2008-krugman1991",
+   "premio": 2008,
+   "laureados": [
+    "Paul Krugman"
+   ],
+   "tema": "internacional",
+   "tipo": "artigo",
+   "titulo": "Target Zones and Exchange Rate Dynamics",
+   "autores": [
+    "Paul Krugman"
+   ],
+   "ano": 1991,
+   "veiculo": "Quarterly Journal of Economics",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2163253068",
+   "doi": "https://doi.org/10.2307/2937922",
+   "citacoes": 1089,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2011-sargent1981",
+   "premio": 2011,
+   "laureados": [
+    "Thomas J. Sargent",
+    "Christopher A. Sims"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Some Unpleasant Monetarist Arithmetic",
+   "autores": [
+    "Thomas J. Sargent",
+    "Neil Wallace"
+   ],
+   "ano": 1981,
+   "veiculo": "Federal Reserve Bank of Minneapolis Quarterly Review",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W4233117719",
+   "doi": "https://doi.org/10.21034/qr.531",
+   "citacoes": 1725,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2011-sargent1975",
+   "premio": 2011,
+   "laureados": [
+    "Thomas J. Sargent",
+    "Christopher A. Sims"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "\"Rational\" Expectations, the Optimal Monetary Instrument, and the Optimal Money Supply Rule",
+   "autores": [
+    "Thomas J. Sargent",
+    "Neil Wallace"
+   ],
+   "ano": 1975,
+   "veiculo": "Journal of Political Economy",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2090766058",
+   "doi": "https://doi.org/10.1086/260321",
+   "citacoes": 2175,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2011-sargent1982",
+   "premio": 2011,
+   "laureados": [
+    "Thomas J. Sargent",
+    "Christopher A. Sims"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "The Ends of Four Big Inflations",
+   "autores": [
+    "Thomas J. Sargent"
+   ],
+   "ano": 1982,
+   "veiculo": "Inflation: Causes and Effects (NBER)",
+   "citado_pelo_comite": false,
+   "openalex_id": "https://openalex.org/W4301480378",
+   "doi": "https://doi.org/10.21034/wp.158",
+   "citacoes": 197,
+   "pdf_aberto": "http://researchdatabase.minneapolisfed.org/downloads/zg64tm05b",
+   "pagina_aberta": "https://doi.org/10.21034/wp.158",
+   "prioridade": 2
+  },
+  {
+   "id": "nobel2011-sims1980",
+   "premio": 2011,
+   "laureados": [
+    "Thomas J. Sargent",
+    "Christopher A. Sims"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Macroeconomics and Reality",
+   "autores": [
+    "Christopher A. Sims"
+   ],
+   "ano": 1980,
+   "veiculo": "Econometrica",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2019459021",
+   "doi": "https://doi.org/10.2307/1912017",
+   "citacoes": 12836,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2011-sims1992",
+   "premio": 2011,
+   "laureados": [
+    "Thomas J. Sargent",
+    "Christopher A. Sims"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Interpreting the Macroeconomic Time Series Facts: The Effects of Monetary Policy",
+   "autores": [
+    "Christopher A. Sims"
+   ],
+   "ano": 1992,
+   "veiculo": "European Economic Review",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W1569851657",
+   "doi": "https://doi.org/10.1016/0014-2921(92)90042-u",
+   "citacoes": 487,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2011-sims1994",
+   "premio": 2011,
+   "laureados": [
+    "Thomas J. Sargent",
+    "Christopher A. Sims"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "A Simple Model for Study of the Determination of the Price Level and the Interaction of Monetary and Fiscal Policy",
+   "autores": [
+    "Christopher A. Sims"
+   ],
+   "ano": 1994,
+   "veiculo": "Economic Theory",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2079768115",
+   "doi": "https://doi.org/10.1007/bf01215378",
+   "citacoes": 1060,
+   "pdf_aberto": null,
+   "pagina_aberta": "https://doi.org/10.1007/bf01215378",
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2013-hansen1982",
+   "premio": 2013,
+   "laureados": [
+    "Lars Peter Hansen"
+   ],
+   "tema": "metodos",
+   "tipo": "artigo",
+   "titulo": "Large Sample Properties of Generalized Method of Moments Estimators",
+   "autores": [
+    "Lars Peter Hansen"
+   ],
+   "ano": 1982,
+   "veiculo": "Econometrica",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2028995298",
+   "doi": "https://doi.org/10.2307/1912775",
+   "citacoes": 13680,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2013-hansen1982b",
+   "premio": 2013,
+   "laureados": [
+    "Lars Peter Hansen"
+   ],
+   "tema": "metodos",
+   "tipo": "artigo",
+   "titulo": "Generalized Instrumental Variables Estimation of Nonlinear Rational Expectations Models",
+   "autores": [
+    "Lars Peter Hansen",
+    "Kenneth J. Singleton"
+   ],
+   "ano": 1982,
+   "veiculo": "Econometrica",
+   "citado_pelo_comite": false,
+   "openalex_id": "https://openalex.org/W2053504955",
+   "doi": "https://doi.org/10.2307/1911486",
+   "citacoes": 2065,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 2
+  },
+  {
+   "id": "nobel2022-bernanke1983",
+   "premio": 2022,
+   "laureados": [
+    "Ben S. Bernanke",
+    "Douglas W. Diamond",
+    "Philip H. Dybvig"
+   ],
+   "tema": "financeiro",
+   "tipo": "artigo",
+   "titulo": "Nonmonetary Effects of the Financial Crisis in the Propagation of the Great Depression",
+   "autores": [
+    "Ben S. Bernanke"
+   ],
+   "ano": 1983,
+   "veiculo": "American Economic Review",
+   "citado_pelo_comite": true,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2022-diamond1983",
+   "premio": 2022,
+   "laureados": [
+    "Ben S. Bernanke",
+    "Douglas W. Diamond",
+    "Philip H. Dybvig"
+   ],
+   "tema": "financeiro",
+   "tipo": "artigo",
+   "titulo": "Bank Runs, Deposit Insurance, and Liquidity",
+   "autores": [
+    "Douglas W. Diamond",
+    "Philip H. Dybvig"
+   ],
+   "ano": 1983,
+   "veiculo": "Journal of Political Economy",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2157509893",
+   "doi": "https://doi.org/10.1086/261155",
+   "citacoes": 9696,
+   "pdf_aberto": null,
+   "pagina_aberta": "http://knowledge.uchicago.edu/record/4957",
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2022-diamond1984",
+   "premio": 2022,
+   "laureados": [
+    "Ben S. Bernanke",
+    "Douglas W. Diamond",
+    "Philip H. Dybvig"
+   ],
+   "tema": "financeiro",
+   "tipo": "artigo",
+   "titulo": "Financial Intermediation and Delegated Monitoring",
+   "autores": [
+    "Douglas W. Diamond"
+   ],
+   "ano": 1984,
+   "veiculo": "Review of Economic Studies",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2108491286",
+   "doi": "https://doi.org/10.2307/2297430",
+   "citacoes": 8400,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2022-bernanke1989",
+   "premio": 2022,
+   "laureados": [
+    "Ben S. Bernanke",
+    "Douglas W. Diamond",
+    "Philip H. Dybvig"
+   ],
+   "tema": "financeiro",
+   "tipo": "artigo",
+   "titulo": "Agency Costs, Net Worth, and Business Fluctuations",
+   "autores": [
+    "Ben S. Bernanke",
+    "Mark Gertler"
+   ],
+   "ano": 1989,
+   "veiculo": "American Economic Review",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W1933529014",
+   "doi": "https://doi.org/10.22004/ag.econ.292693",
+   "citacoes": 4385,
+   "pdf_aberto": "http://ageconsearch.umn.edu/record/292693",
+   "pagina_aberta": "http://ageconsearch.umn.edu/record/292693",
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2022-bernanke1995",
+   "premio": 2022,
+   "laureados": [
+    "Ben S. Bernanke",
+    "Douglas W. Diamond",
+    "Philip H. Dybvig"
+   ],
+   "tema": "financeiro",
+   "tipo": "artigo",
+   "titulo": "Inside the Black Box: The Credit Channel of Monetary Policy Transmission",
+   "autores": [
+    "Ben S. Bernanke",
+    "Mark Gertler"
+   ],
+   "ano": 1995,
+   "veiculo": "Journal of Economic Perspectives",
+   "citado_pelo_comite": false,
+   "openalex_id": "https://openalex.org/W3121935849",
+   "doi": "https://doi.org/10.1257/jep.9.4.27",
+   "citacoes": 4209,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 2
+  },
+  {
+   "id": "nobel2026-hall1978",
+   "premio": 2026,
+   "laureados": [
+    "Robert E. Hall",
+    "Michael Woodford"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Stochastic Implications of the Life Cycle-Permanent Income Hypothesis: Theory and Evidence",
+   "autores": [
+    "Robert E. Hall"
+   ],
+   "ano": 1978,
+   "veiculo": "Journal of Political Economy",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2081845494",
+   "doi": "https://doi.org/10.1086/260724",
+   "citacoes": 3588,
+   "pdf_aberto": null,
+   "pagina_aberta": "https://papers.ssrn.com/sol3/Delivery.cfm/nber_R0015.pdf?abstractid=225080&mirid=1",
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2026-hall1988",
+   "premio": 2026,
+   "laureados": [
+    "Robert E. Hall",
+    "Michael Woodford"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Intertemporal Substitution in Consumption",
+   "autores": [
+    "Robert E. Hall"
+   ],
+   "ano": 1988,
+   "veiculo": "Journal of Political Economy",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2034946940",
+   "doi": "https://doi.org/10.1086/261539",
+   "citacoes": 1567,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2026-rotemberg1991",
+   "premio": 2026,
+   "laureados": [
+    "Robert E. Hall",
+    "Michael Woodford"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Markups and the Business Cycle",
+   "autores": [
+    "Julio J. Rotemberg",
+    "Michael Woodford"
+   ],
+   "ano": 1991,
+   "veiculo": "NBER Macroeconomics Annual",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2090778584",
+   "doi": "https://doi.org/10.1086/654159",
+   "citacoes": 428,
+   "pdf_aberto": "https://www.journals.uchicago.edu/doi/epdf/10.1086/654159",
+   "pagina_aberta": "https://doi.org/10.1086/654159",
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2026-rotemberg1997",
+   "premio": 2026,
+   "laureados": [
+    "Robert E. Hall",
+    "Michael Woodford"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "An Optimization-Based Econometric Framework for the Evaluation of Monetary Policy",
+   "autores": [
+    "Julio J. Rotemberg",
+    "Michael Woodford"
+   ],
+   "ano": 1997,
+   "veiculo": "NBER Macroeconomics Annual",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2127680685",
+   "doi": "https://doi.org/10.1086/654340",
+   "citacoes": 2079,
+   "pdf_aberto": "https://www.journals.uchicago.edu/doi/epdf/10.1086/654340",
+   "pagina_aberta": "https://doi.org/10.1086/654340",
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2026-woodford1995",
+   "premio": 2026,
+   "laureados": [
+    "Robert E. Hall",
+    "Michael Woodford"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Price-Level Determinacy without Control of a Monetary Aggregate",
+   "autores": [
+    "Michael Woodford"
+   ],
+   "ano": 1995,
+   "veiculo": "Carnegie-Rochester Conference Series on Public Policy",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W3121836009",
+   "doi": "https://doi.org/10.1016/0167-2231(95)90033-0",
+   "citacoes": 530,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2026-woodford1998",
+   "premio": 2026,
+   "laureados": [
+    "Robert E. Hall",
+    "Michael Woodford"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Doing without Money: Controlling Inflation in a Post-Monetary World",
+   "autores": [
+    "Michael Woodford"
+   ],
+   "ano": 1998,
+   "veiculo": "Review of Economic Dynamics",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2209061542",
+   "doi": "https://doi.org/10.1006/redy.1997.0006",
+   "citacoes": 228,
+   "pdf_aberto": null,
+   "pagina_aberta": null,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2026-woodford2003",
+   "premio": 2026,
+   "laureados": [
+    "Robert E. Hall",
+    "Michael Woodford"
+   ],
+   "tema": "monetaria",
+   "tipo": "livro",
+   "titulo": "Interest and Prices: Foundations of a Theory of Monetary Policy",
+   "autores": [
+    "Michael Woodford"
+   ],
+   "ano": 2003,
+   "veiculo": "Princeton University Press",
+   "citado_pelo_comite": true,
+   "prioridade": 1
+  },
+  {
+   "id": "nobel2026-woodford2005",
+   "premio": 2026,
+   "laureados": [
+    "Robert E. Hall",
+    "Michael Woodford"
+   ],
+   "tema": "monetaria",
+   "tipo": "artigo",
+   "titulo": "Central Bank Communication and Policy Effectiveness",
+   "autores": [
+    "Michael Woodford"
+   ],
+   "ano": 2005,
+   "veiculo": "Jackson Hole Economic Policy Symposium",
+   "citado_pelo_comite": true,
+   "openalex_id": "https://openalex.org/W2151748264",
+   "doi": "https://doi.org/10.3386/w11898",
+   "citacoes": 438,
+   "pdf_aberto": "https://doi.org/10.3386/w11898",
+   "pagina_aberta": "https://doi.org/10.3386/w11898",
+   "prioridade": 1
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+feedparser>=6.0
+requests>=2.31
+# Cânone (build_canone) e conversão de papers para EPUB no envio ao Kindle
+pypdf>=4.0
+pymupdf4llm>=0.2
